@@ -13,7 +13,15 @@ Daarnaast ben ik een stuk wijzer geworden van het bericht van Amy. In het begin 
 
 ## S2W1 · User stories opdelen & wireframes schetsen
 > 28 september 2022
-Na de aftrap van Sprint 2, volgden we dinsdag een college over schetsen, het opzetten van wireframes en de theorie van low- & high fidelty schetsen. Vervolgens
+
+Na de aftrap van Sprint 2, volgden we dinsdag een college over schetsen, het opzetten van wireframes en de theorie van low- & high-fidelty schetsen. Hier werd goed duidelijk gemaakt wat er werd bedoelt doormiddel van een spectrum tussen deze twee methodes. 
+
+Na het college gingen we als een raket schets oefeningen uitvoeren. Eerst met het systematisch vierkanten van 5 centimeter tekenen en vervolgens het namaken van onze telefoon op ware grote. De conclusie daaruit was dat we, waaronder ook ik, te klein begonnen. Onze telefoons waren telkens toch een fractie groter. 
+
+Tot slot was deze dag gepland om volledig te schetsen en een high-fidelity op te zetten.
+
+Vandaag was ik weer verrast van het resultaat van het schetsen. Het warmdraaien met het maken van vierkanten vond ik een goeie workout om in het vervolg nog een keer toe te passen. 
+
 
 ## S2W1 · Code/Design review
 > 30 september 2022
