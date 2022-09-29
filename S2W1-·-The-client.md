@@ -1,9 +1,15 @@
 ## S2W1 · Agile projectmethodiek
 > 26 september 2022
 
-Afgelopen maandag begonnen we de week met een nieuwe sprint: The Client. Na het hoorcollege kozen we een organisatie waarvoor we aan de slag gingen. Ik koos voor Vervoerregio Amsterdam omdat transport en vervoer mij erg aan sprak. Deze partij kwam samen met alle andere bedrijven een briefing geven waarop wij vragen konden stellen om duidelijkheid te creëren voor de opdracht en ons resultaat af te stemmen op de wens van de klant.
+Afgelopen maandag begonnen we de week met een nieuwe sprint: The Client. Na het hoorcollege kozen we een organisatie waarvoor we aan de slag gingen. Ik koos voor Vervoerregio Amsterdam omdat transport en vervoer mij erg aan sprak. Deze partij kwam samen met alle andere bedrijven een briefing geven waarop wij vragen konden stellen om duidelijkheid te creëren voor de opdracht en ons resultaat af te stemmen op de wens van de klant. Dit project zullen we individueel in groepen uitvoeren. De leden van mijn groepje zijn: Tristan de Muijnk, Siem Postmus & Amir Amerian.
+Tot slot hadden we vandaag meteen de debriefing verstuurd waar we 25 uur later antwoord op hebben gehad.
 
-Vandaag
+In de mail hadden we gevraagd om feedback over de opgezette debriefing. Dinsdag kregen we reactie daarop en kregen we te horen dat de debriefing helemaal in orde was, alleen de ontvanger verkeerd hadden begrepen. In plaats van de klant direct te mailen, was de bedoeling Amy van Academie van de Stad. 
+
+Vandaag heb ik met nieuwe energie en enthousiasme gestart. Tevens ben ik erg tevreden met de mensen in de groep waar ik kennis uit kan halen en visa versa. Ik hoop dat ik hun ook veel vaardigheden en kennis kan overdragen. Ik ben trots dat we na een aantal uur begrepen hadden wat er van ons verwacht word. 
+
+Daarnaast ben ik een stuk wijzer geworden van het bericht van Amy. In het begin schrok ik van de mail, maar wist het uiteindelijk mijn emotie te doven en te kalmeren. Tot slot ben ik erg blij dat ik tijdens de briefing veel vragen over diverse onderwerpen heb gesteld. Achteraf gezien had ik graag meer willen vragen, alleen zou het gevolg zijn dat ik de potentiële vragen van anderen zou kapen. Voortaan zal ik verder vragen afvuren net zolang ik tot een halt word geroepen.
+
 
 ## S2W1 · User stories opdelen & wireframes schetsen
 > 28 september 2022
