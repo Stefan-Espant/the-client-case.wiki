@@ -1,5 +1,6 @@
 ## S2W1 · Agile projectmethodiek
 > 26 september 2022
+
 Afgelopen maandag begonnen we de week met een nieuwe sprint: The Client. Na het hoorcollege kozen we een organisatie waarvoor we aan de slag gingen. Ik koos voor Vervoerregio Amsterdam omdat transport en vervoer mij erg aan sprak. Deze partij kwam samen met alle andere bedrijven een briefing geven waarop wij vragen konden stellen om duidelijkheid te creëren voor de opdracht en ons resultaat af te stemmen op de wens van de klant.
 
 Vandaag
