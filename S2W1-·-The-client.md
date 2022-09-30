@@ -25,4 +25,5 @@ Vandaag was ik weer verrast van het resultaat van het schetsen. Het warmdraaien 
 
 ## S2W1 · Code/Design review
 > 30 september 2022
+
 Aan het einde van de week heb ik samen met Tristan, Elina en Fouad naar mijn code gekeken en gecontroleerd op fouten. Ik heb tot zover 2 issues gekregen wat betreft over de semantiek van mijn elementen. Tevens heb ik door dat ik elementen een aria-label kan geven zodat screenreaders ook begrijpen wat er staat.
