@@ -29,3 +29,5 @@ Vandaag was ik weer verrast van het resultaat van het schetsen. Het warmdraaien 
 Aan het einde van de week heb ik samen met Tristan, Elina en Fouad naar mijn code gekeken en gecontroleerd op fouten. Ik heb tot zover 2 issues gekregen wat betreft over de semantiek van mijn elementen. Tevens heb ik door dat ik elementen een aria-label kan geven zodat screenreaders ook begrijpen wat er staat.
 <br><br>
 's Middags hebben Amir, Siem, Tristan en ik samen met Boudewijn van het tweede jaar een wrap-up gedaan om samen te vatten wat we de afgelopen week hebben volbracht. Waar waren we tegenaan gelopen en wat zijn we aankomende week van plan.
+<br><br>
+Ook deze keer was de code review erg verhelderend. Het semantisch opmaken van mijn pagina in HTML zit nog niet volledig in mijn systeem, maar dankzij deze reviews zie ik het telkens weer in.
