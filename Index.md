@@ -24,11 +24,17 @@ Achteraf was ik zelf nog niet tevreden en was het onduidelijk hoe het totale pla
 Ik besloot opnieuw een schets te maken geïnspireerd op de eerste keuze en bracht bij deze wat meer context wat welk element is.
 
 <img width="437" alt="Schermafbeelding 2022-09-30 om 11 54 51" src="https://user-images.githubusercontent.com/89298385/193245141-d0700936-e68e-4a57-baf0-79ca9ff5a013.png">
+<br><br>
+Nadat het schetsen heb ik intussen een statisch ontwerp in figma opgezet om zo duidelijk een beeld te geven hoe mijn schetsen in kleur eruit zouden komen te zien.
 
 ## Bouwen
 Nadat ik mijn schetsen definitief had opgemaakt begon ik met de bouw van de landingspagina. Vanuit daar worden ook alle pagina's gelinkt. Ik begon eerst met de mobiele versie om de layout van dit device in orde te krijgen. 
 <br><br>
 Alle content die we nodig hadden voor de tool zat in een excel-bestand en kregen deze via Github doorgestuurd. Tevens de styleguide kon vanaf Github worden gedownload als PDF bestand. Deze stond centraal bij het ontwerpen en de bouw van de sitemap.
+<br><br>
+<img width="500" alt="Schermafbeelding 2022-10-13 om 12 35 29" src="https://user-images.githubusercontent.com/89298385/195574814-2c0fd7b0-b439-4d31-ba59-18d4f8ba65f2.png"><br>
+<img width="900" alt="Schermafbeelding 2022-10-13 om 12 36 28" src="https://user-images.githubusercontent.com/89298385/195575024-acb12d87-621b-44a5-a515-f2a6cf394994.png">
+
 
 ## Integreren
 Bij het uploaden van mijn werk ben ik de tel kwijt geraakt hoeveel keer ik heb lopen aanpassen en opnieuw pushen.
