@@ -1,5 +1,6 @@
 ## Analyseren
 Tijdens de briefing heb ik veel vragen proberen te stellen om zo goed de wens van de klant te achterhalen.
+We kregen als opdrachtnemers nog een aantal docuemten opgestuurd, waaronder de content excel-sheet en de styleguide. Deze zouden een grote rol hebben aankomende weken.
 
 ## Ontwerpen
 Tijdens het schetseb heb ik goed mijn inspiratie uit de styleguide gehaald. 
