@@ -24,9 +24,35 @@ Ik besloot opnieuw een schets te maken geïnspireerd op de eerste keuze en brach
 
 <img width="437" alt="Schermafbeelding 2022-09-30 om 11 54 51" src="https://user-images.githubusercontent.com/89298385/193245141-d0700936-e68e-4a57-baf0-79ca9ff5a013.png">
 
-
 ## Bouwen
+Nadat ik mijn schetsen definitief had opgemaakt begon ik met de bouw van de landingspagina. Vanuit daar worden ook alle pagina's gelinkt. Ik begon eerst met de mobiele versie om de layout van dit device in orde te krijgen. 
+<br><br>
+Alle content die we nodig hadden voor de tool zat in een excel-bestand en kregen deze via Github doorgestuurd. Tevens de styleguide kon vanaf Github worden gedownload als PDF bestand. Deze stond centraal bij het ontwerpen en de bouw van de sitemap.
 
 ## Integreren
+Bij het uploaden van mijn werk ben ik de tel kwijt geraakt hoeveel keer ik heb lopen aanpassen en opnieuw pushen.
+In de Readme heb ik overzichtelijk genoteerd waar mijn sitemap uit bestaat.
 
 ## Testen
+Voor het testen heb ik een dag vrijgehouden in mijn planning om oneffenheden op te sporen en deze aan te passen. Ik vroeg meerdere studenten om mijn website te openen en vrij hun gang te laten gaan en te zoeken of zij problemen konden vinden. Deze oproep had ik ook in Discord geplaatst in het kanaal code-vragen.
+<br><br>
+<img width="400" alt="Schermafbeelding 2022-10-13 om 11 55 42" src="https://user-images.githubusercontent.com/89298385/195566901-19972841-3ee3-41cb-9247-d884157a43ec.png">
+<br><br>
+Wat mij opviel waren de volgende punten:
+<br><br>
+### 1. De halverwege afgebroken header
+Het bleek dat de header niet de volledige breedte van het scherm innam. `width: 90vw` ipv `width: 100vw`<br>
+Deze bug trad alleen op bij laptops die op Windows draaiden.
+<br><br>
+<img width="900" alt="Schermafbeelding 2022-10-13 om 12 25 55" src="https://user-images.githubusercontent.com/89298385/195572758-d3f0b803-7903-40e0-b91d-e2543aa5364a.png">
+<br><br>
+### 2. De vullende paragraaf 
+Op de pagina Robuust had de laatste paragraaf een breedte die langer was dan 12 woorden. <br>
+Technisch gezien heeft de leeslengte van een zin een maximale breedte van 10-12 woorden om de aandacht van de gebruiker erbij te houden.<br>
+Het bleek dat die paragraaf geen `<p>` element had om de tekst heen. Deze tag staat met de volgende instelling aangegeven dat bij een grotere breedte de zin word onderbroken en op de volgende regel word hervat: `max-width: 30em;`. Nadat ik de tag had ingesteld was deze error gefixt.
+<br><br>
+<img width="900" alt="Schermafbeelding 2022-10-13 om 12 28 14" src="https://user-images.githubusercontent.com/89298385/195573969-ab44c781-ae31-4ffa-973d-6fcadbd39847.png">
+
+
+
+
