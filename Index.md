@@ -59,7 +59,7 @@ Technisch gezien heeft de leeslengte van een zin een maximale breedte van 10-12 
 Het bleek dat die paragraaf geen `<p>` element had om de tekst heen. Deze tag staat met de volgende instelling aangegeven dat bij een grotere breedte de zin word onderbroken en op de volgende regel word hervat: `max-width: 30em;`. Nadat ik de tag had ingesteld was deze error gefixt.
 <br><br>
 <img width="900" alt="Schermafbeelding 2022-10-13 om 12 28 14" src="https://user-images.githubusercontent.com/89298385/195573969-ab44c781-ae31-4ffa-973d-6fcadbd39847.png">
-
-
+<br><br>
+### 
 
 
