@@ -3,7 +3,7 @@ Tijdens de briefing heb ik veel vragen proberen te stellen om zo goed de wens va
 We kregen als opdrachtnemers nog een aantal docuemten opgestuurd, waaronder de content excel-sheet en de styleguide. Deze zouden een grote rol hebben aankomende weken.
 
 ## Ontwerpen
-Tijdens het schetseb heb ik goed mijn inspiratie uit de styleguide gehaald. 
+Tijdens het schetsen heb ik goed mijn inspiratie uit de styleguide gehaald. 
 <br><br>
 <img width="360" alt="Schermafbeelding 2022-09-30 om 12 25 55" src="https://user-images.githubusercontent.com/89298385/193250644-3a7f133a-8953-48af-aa0c-5061e50ba5a0.png">
 <img width="360" alt="Schermafbeelding 2022-09-30 om 12 26 01" src="https://user-images.githubusercontent.com/89298385/193250647-340d8630-d6ac-4c38-8af3-2f6af0f264e6.png">
