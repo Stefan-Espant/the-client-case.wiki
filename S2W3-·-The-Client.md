@@ -4,5 +4,5 @@
 ## Presenteren
 > woensdag 12 oktober 2022
 
-## Sprint review
+## Retrospect sprint 2
 > vrijdag 14 oktober 2022
