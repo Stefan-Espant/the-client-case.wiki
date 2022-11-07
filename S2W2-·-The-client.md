@@ -26,3 +26,4 @@ Naamgeving is ook van belang in CSS classes (.) en id's (#). Wees specifiek in h
 
 
 Deze theorie was mij een klein beetje weggezakt maar door de talk weer opgefrist.
+Ik kan mijzelf daar ook in vinden, want zodra ik in de nabije toekomst met een code moet werken dat door een andere frontender in het verleden is ontwikkeld, moet ik ook weten hoe die werkt. Semantiek blijft een belangrijke rol in de frontend wereld.
