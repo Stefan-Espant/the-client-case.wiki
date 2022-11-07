@@ -2,7 +2,10 @@
 > maandag 3 oktober 2022
 
 We begonnen de week met een talk over het maken van layouts in CSS. 
+We werden geïntroduceerd met grids binnen CSS. Een grid heeft een vast indeling. Het bevat marges rondom, gutters wat ruimte geeft aan de modules. Verticale modules noem je een kolom en horizontaal zijn het rijen en er zijn spacial zones die uit individuele en multi modules bestaan.  
 
+De breakdownschets geeft een eenvoudig beeld weer hoe de CSS invloed uitoefent op de live code.   Bij iedere layout staat een breakdownschets die de CSS aangeeft.  Aangezien de HTML overal hetzelfde blijft, heb ik deze alleen bij de eerste layout geimplementeerd.
+Nadat vertelt was dat de Advanced layouts optioneel waren, heb ik als nog de eerste tweede opdrachten gemaakt. Bij de derde liep ik vast vanwege de complexiteit van de grid-template.
 
 ## Typografie & leesbaarheid
 > woensdag 5 oktober 2022
@@ -42,7 +45,7 @@ Onder absolute waardes vallen:
 * Punten (pt)
 * Pixels (px)
 
-relatieve waardes zijn waardes die afhankelijk van het apparaat kunnen verschillen 
+Relatieve waardes zijn waardes die afhankelijk van het apparaat kunnen verschillen 
 Onder relatieve waardes vallen:
 * Default font-size (em)
 * Default font-size root (rem)
