@@ -23,3 +23,6 @@ Op de laatste dag van deze week legde we weer de focus op het creëren van clean
 Om hiërarchie te creëren is het in laten springen van tekst van belang. Twee tot vier spaties of het gebruik van tabs kan al een verschil maken in consistentie en elegantie. Voor links is de naamgeving ook van belang. Bij spaties gaat de voorkeur meer uit naar een min-teken [-] als naar een underscore [_]. Omdat algemeen gezien een link een underscore krijgt tijdens een hover kan de underscore in de naamgeving wegvallen. 
 
 Naamgeving is ook van belang in CSS classes (.) en id's (#). Wees specifiek in het gebruik van naamgeving zodat iedereen in een oogopslag weet waar de code overgaat. Tevens voorkomt het dat meerdere classes met dezeldfde naam worden ingedeeld wat conflicten zou kunnen veroorzaken.
+
+
+Deze theorie was mij een klein beetje weggezakt maar door de talk weer opgefrist.
